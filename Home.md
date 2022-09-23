@@ -1,7 +1,9 @@
-# Welcome to the next-reverse-proxied wiki!
+# Welcome
 
-For those familiar with docker and docker compose.  
+This is an easy to use boilerplate for painlessly spinning up short term projects like dev apps, voting apps, survey apps, etc.
 
-For those who are new to docker, I can provide you a few tips to get started.
+New to docker?  Start with 
+
+
 
  
