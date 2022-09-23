@@ -1,5 +1,3 @@
-# Docker Tips
-
 A few tips to help you get started using docker
 
 Note: I opt for using docker from the command line.  I don't install docker desktop or docker machine.  These tip reflect accordingly.
